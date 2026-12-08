@@ -1,6 +1,7 @@
 ---
 name: plain-writing
 description: Writes or rewrites any text in plain, direct language, following about 80% of ASD-STE100 Simplified Technical English. It works on documents, READMEs, specs, pull request descriptions and messages. It keeps every fact from the source, adds none, and draws a small box diagram only when words cannot carry a structure. Use it whenever the user asks to write something plainly, to rewrite or simplify a text or a file, says "escribilo simple", "reescribí esto", "lenguaje directo", "plain English" or "make this readable", or says a text is hard to read. To explain a concept or code to the user in chat, use explain-me.
+keep-coding-instructions: true
 ---
 
 # Plain writing
